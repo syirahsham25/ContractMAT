@@ -1,0 +1,48 @@
+{
+    "Academy_Name": "St Mary\u2019s Church of England Primary School, West Derby",
+    "DfE_Number": "341/3327",
+    "MAT_Name": "N/A",
+    "Document_Type": "Framework agreement",
+    "Access_Contact_Name": "Jake Povall",
+    "Customer_Contact_Name": "Julie Driscoll",
+    "Start_Date": "01/04/2023",
+    "Permitted_Users": "St Mary\u2019s Church of England Primary School, West Derby (DfE No. 341/3327)",
+    "Implementation": [
+        "FlightPath Access Education Budgets Flightpath A Inclusive",
+        "FlightPath Access Education Finance Flightpath A Inclusive"
+    ],
+    "Products": [
+        {
+            "Product_Name": "Access Education Finance Site Licence",
+            "Price_Per_Unit": "\u00a32,002 per Site",
+            "No_of_Units": "1",
+            "Annual_SaaS_Fee": "\u00a32,002"
+        },
+        {
+            "Product_Name": "Access Education Per Pupil (Band 4)",
+            "Price_Per_Unit": "\u00a30 per Site",
+            "No_of_Units": "210",
+            "Annual_SaaS_Fee": "\u00a30"
+        },
+        {
+            "Product_Name": "Access Workspace \u2013 Standard Edition - EDU",
+            "Price_Per_Unit": "\u00a3125 per Site",
+            "No_of_Units": "1",
+            "Annual_SaaS_Fee": "\u00a3125"
+        },
+        {
+            "Product_Name": "Access Education Budgets",
+            "Price_Per_Unit": "\u00a3498 per Site",
+            "No_of_Units": "1",
+            "Annual_SaaS_Fee": "\u00a3498"
+        }
+    ],
+    "Annual_SaaS_Fee": "\u00a32,625",
+    "Customer_Success_Plan_Level": "Standard",
+    "Customer_Success_Plan_Fees": "\u00a3394",
+    "Total_Annual_Fee": "\u00a33,019",
+    "Has_Product": "Y",
+    "Source_File": "HCS3509_1.pdf",
+    "Access_Contact_Info": "Jake.povall@theaccessgroup.com",
+    "Customer_Contact_Info": "admin@st-maryswestderby.liverpool.sch.uk"
+}
